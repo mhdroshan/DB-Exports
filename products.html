@@ -47,301 +47,376 @@
           "url": "https://dbexportglobal.com/products.html"
         },
         {
-            "@type": "ListItem",
-            "position": 4,
-            "name": "Fresh Mangoes",
-            "url": "https://dbexportglobal.com/products.html"
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Fresh Mangoes",
+          "url": "https://dbexportglobal.com/products.html"
         }
       ]
     }
     </script>
-    
+
     <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
     <!-- Styles -->
     <link rel="stylesheet" href="css/styles.css">
-    
+
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <!-- Navigation -->
     <header class="header">
         <div class="container">
-            <nav class="navbar">
-                <a href="index.html" class="logo">
+            <nav class="navbar" aria-label="Main navigation">
+                <a href="index.html" class="logo" aria-label="DB Export Home">
                     <img src="images/White-logo.png" alt="DB Export" class="logo-white">
                     <img src="images/logo.png" alt="DB Export" class="logo-colored">
                 </a>
-                <div class="nav-links">
-                    <div class="mobile-close-btn"><i class="fas fa-times"></i></div>
+                <div class="nav-links" id="primary-nav">
+                    <button type="button" class="mobile-close-btn" aria-label="Close navigation menu">
+                        <i class="fas fa-times" aria-hidden="true"></i>
+                    </button>
                     <ul class="nav-menu-items">
                         <li><a href="index.html">Home</a></li>
                         <li><a href="about.html">About Us</a></li>
-                        <li><a href="products.html" class="active">Products</a></li>
+                        <li><a href="products.html" class="active" aria-current="page">Products</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
+                    <a href="contact.html" class="nav-cta">Request Quote</a>
                     <div class="mobile-contact-info">
-                        <p><i class="fas fa-envelope"></i> dbexportglobal@gmail.com</p>
-                        <p><i class="fas fa-phone"></i> +91 96564 12101</p>
+                        <p><i class="fas fa-envelope" aria-hidden="true"></i> dbexportglobal@gmail.com</p>
+                        <p><i class="fas fa-phone" aria-hidden="true"></i> +91 96564 12101</p>
                     </div>
                 </div>
-                <div class="hamburger">
+                <button type="button" class="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
                     <span></span>
                     <span></span>
                     <span></span>
-                </div>
+                </button>
             </nav>
         </div>
     </header>
 
-    <!-- Page Header -->
-    <section class="page-header" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/hero-bg.png');">
-        <div class="container">
-            <h1>Our Quality Exports</h1>
-            <p>Handpicked from the finest gardens of Kerala.</p>
-        </div>
-    </section>
-
-    <!-- Products Grid -->
-    <section class="products-section section-padding">
-        <div class="container">
-            <!-- Filter -->
-            <div class="product-filter">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="spices">Spices</button>
-                <button class="filter-btn" data-filter="fruits">Fruits</button>
-                <button class="filter-btn" data-filter="vegetables">Vegetables</button>
-                <button class="filter-btn" data-filter="agro">Agro Foods</button>
+    <main id="main-content">
+        <!-- Page Header -->
+        <section class="page-header" style="background-image: linear-gradient(180deg, rgba(12, 20, 15, 0.7), rgba(12, 20, 15, 0.85)), url('images/hero-bg.png');">
+            <div class="container">
+                <h1>Our Quality Exports</h1>
+                <p>Handpicked from the finest gardens of Kerala.</p>
             </div>
+        </section>
 
-            <div class="product-grid" id="products-container">
-                <!-- Spices -->
-                <div class="product-card" data-category="spices">
-                    <div class="product-image">
-                        <img src="images/products/black-pepper.png" alt="Black Pepper">
+        <!-- Products Grid -->
+        <section class="products-section section-padding">
+            <div class="container">
+                <!-- Filter & Search Toolbar -->
+                <div class="catalog-toolbar">
+                    <div class="product-filter" role="group" aria-label="Filter products by category">
+                        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+                        <button type="button" class="filter-btn" data-filter="spices" aria-pressed="false">Spices</button>
+                        <button type="button" class="filter-btn" data-filter="fruits" aria-pressed="false">Fruits</button>
+                        <button type="button" class="filter-btn" data-filter="vegetables" aria-pressed="false">Vegetables</button>
+                        <button type="button" class="filter-btn" data-filter="agro" aria-pressed="false">Agro Foods</button>
                     </div>
-                    <div class="product-info">
-                        <h3>Black Pepper</h3>
-                        <p class="grade">Grade: MG-1, 500GL - 550GL</p>
-                        <p>Known as 'Black Gold', our pepper is bold, pungent, and aromatic.</p>
-                        <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Black%20Pepper" class="btn btn-outline" target="_blank" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 15px;">Enquire Now</a>
+                    <div class="catalog-controls">
+                        <div class="catalog-search">
+                            <i class="fas fa-search" aria-hidden="true"></i>
+                            <input type="search" id="productSearch" placeholder="Search products..." aria-label="Search products">
+                        </div>
+                        <span class="catalog-count" id="catalogCount" aria-live="polite">18 Products</span>
                     </div>
                 </div>
 
-                <div class="product-card" data-category="spices">
-                    <div class="product-image">
-                        <img src="images/products/cardamom.png" alt="Cardamom">
+                <div class="product-grid" id="products-container">
+                    <!-- Spices -->
+                    <div class="product-card" data-category="spices">
+                        <div class="product-image">
+                            <img src="images/products/black-pepper.png" alt="Black Pepper" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-category-tag">Spices</span>
+                            </div>
+                            <h3>Black Pepper</h3>
+                            <p class="grade">Grade: MG-1, 500GL - 550GL</p>
+                            <p>Known as 'Black Gold', our pepper is bold, pungent, and aromatic.</p>
+                            <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Black%20Pepper" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                        </div>
                     </div>
-                    <div class="product-info">
-                        <h3>Cardamom</h3>
-                        <p class="grade">Grade: 8mm Bold</p>
-                        <p>Export quality green cardamom with rich fragrance and flavor.</p>
-                        <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Cardamom" class="btn btn-outline" target="_blank" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 15px;">Enquire Now</a>
+
+                    <div class="product-card" data-category="spices">
+                        <div class="product-image">
+                            <img src="images/products/cardamom.png" alt="Cardamom" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-category-tag">Spices</span>
+                            </div>
+                            <h3>Cardamom</h3>
+                            <p class="grade">Grade: 8mm Bold</p>
+                            <p>Export quality green cardamom with rich fragrance and flavor.</p>
+                            <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Cardamom" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="spices">
+                        <div class="product-image">
+                            <img src="images/products/turmeric.png" alt="Turmeric" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-category-tag">Spices</span>
+                            </div>
+                            <h3>Turmeric</h3>
+                            <p class="grade">Curcumin: 3% - 5%</p>
+                            <p>Vibrant yellow turmeric with high medicinal value.</p>
+                            <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Turmeric" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="spices">
+                        <div class="product-image">
+                            <img src="images/products/clove.png" alt="Cloves" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-category-tag">Spices</span>
+                            </div>
+                            <h3>Cloves</h3>
+                            <p class="grade">Grade: Hand-picked</p>
+                            <p>Aromatic flower buds used for culinary and medicinal purposes.</p>
+                            <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Cloves" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="spices">
+                        <div class="product-image">
+                            <img src="images/products/cinnamon.png" alt="Cinnamon" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-category-tag">Spices</span>
+                            </div>
+                            <h3>Cinnamon</h3>
+                            <p class="grade">Type: Ceylon / Cassia</p>
+                            <p>Sweet and woody flavor, perfect for baking and curries.</p>
+                            <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Cinnamon" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="spices">
+                        <div class="product-image">
+                            <img src="images/products/nutmeg.png" alt="Nutmeg" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-category-tag">Spices</span>
+                            </div>
+                            <h3>Nutmeg &amp; Mace</h3>
+                            <p class="grade">Grade: ABCD</p>
+                            <p>Subtly sweet spice used in desserts and savory dishes.</p>
+                            <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Nutmeg%20%26%20Mace" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="spices">
+                        <div class="product-image">
+                            <img src="images/products/ginger.png" alt="Ginger" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-category-tag">Spices</span>
+                            </div>
+                            <h3>Dry Ginger</h3>
+                            <p class="grade">Origin: Cochin</p>
+                            <p>Premium quality dried ginger slices and powder.</p>
+                            <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Dry%20Ginger" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="spices">
+                        <div class="product-image">
+                            <img src="images/products/spice-blends.png" alt="Spice Blends" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-category-tag">Spices</span>
+                            </div>
+                            <h3>Custom Spice Blends</h3>
+                            <p class="grade">Customized</p>
+                            <p>Tailor-made spice mixes like Curry Powder, Garam Masala, etc.</p>
+                            <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Custom%20Spice%20Blends" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Fruits -->
+                    <div class="product-card" data-category="fruits">
+                        <div class="product-image">
+                            <img src="images/products/fruit_mango.png" alt="Fresh Mangoes" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-category-tag">Fruits</span>
+                            </div>
+                            <h3>Fresh Mangoes</h3>
+                            <p class="grade">Variety: Alphonso / Kesar</p>
+                            <p>Sweet, juicy, and premium quality Indian mangoes.</p>
+                            <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Fresh%20Mangoes" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="fruits">
+                        <div class="product-image">
+                            <img src="images/products/fruit_banana_new.png" alt="Banana" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-category-tag">Fruits</span>
+                            </div>
+                            <h3>Nendran Banana</h3>
+                            <p class="grade">Origin: Kerala</p>
+                            <p>Authentic Kerala Nendran bananas, rich in fiber and potassium.</p>
+                            <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Nendran%20Banana" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="fruits">
+                        <div class="product-image">
+                            <img src="images/products/fruit_pineapple.png" alt="Pineapple" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-category-tag">Fruits</span>
+                            </div>
+                            <h3>Pineapple</h3>
+                            <p class="grade">Variety: Vazhakulam</p>
+                            <p>GI-tagged Vazhakulam pineapple, known for sweetness.</p>
+                            <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Pineapple" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Vegetables -->
+                    <div class="product-card" data-category="vegetables">
+                        <div class="product-image">
+                            <img src="images/products/veg_tapioca.png" alt="Tapioca" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-category-tag">Vegetables</span>
+                            </div>
+                            <h3>Tapioca (Cassava)</h3>
+                            <p class="grade">Quality: Export Grade</p>
+                            <p>Fresh, starchy tuber roots sourced directly from farms.</p>
+                            <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Tapioca%20(Cassava)" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="vegetables">
+                        <div class="product-image">
+                            <img src="images/products/veg_onion.png" alt="Onion" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-category-tag">Vegetables</span>
+                            </div>
+                            <h3>Onion</h3>
+                            <p class="grade">Quality: Fresh Red</p>
+                            <p>High-quality red onions with strong flavor and aroma.</p>
+                            <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Onion" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="vegetables">
+                        <div class="product-image">
+                            <img src="images/products/veg_chilli.png" alt="Green Chilli" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-category-tag">Vegetables</span>
+                            </div>
+                            <h3>Green Chilli</h3>
+                            <p class="grade">Type: Spicy</p>
+                            <p>Fresh green chillies with high heat and pungent aroma.</p>
+                            <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Green%20Chilli" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Agro Foods -->
+                    <div class="product-card" data-category="agro">
+                        <div class="product-image">
+                            <img src="images/products/agro_chips.png" alt="Banana Chips" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-category-tag">Agro Foods</span>
+                            </div>
+                            <h3>Banana Chips</h3>
+                            <p class="grade">Type: Fried in Coconut Oil</p>
+                            <p>Crispy, authentic Kerala banana chips.</p>
+                            <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Banana%20Chips" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="agro">
+                        <div class="product-image">
+                            <img src="images/products/agro_multigrains.png" alt="Multigrains" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-category-tag">Agro Foods</span>
+                            </div>
+                            <h3>Multigrains</h3>
+                            <p class="grade">Source: Rich Source of Fiber</p>
+                            <p>Healthy mix of grains and seeds for a nutritious diet.</p>
+                            <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Multigrains" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="agro">
+                        <div class="product-image">
+                            <img src="images/products/agro_raagi.png" alt="Raagi" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-category-tag">Agro Foods</span>
+                            </div>
+                            <h3>Raagi</h3>
+                            <p class="grade">Type: Organic Finger Millet</p>
+                            <p>Nutritious finger millet powder, rich in calcium and iron.</p>
+                            <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Raagi" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                        </div>
+                    </div>
+
+                    <!-- More Spices -->
+                    <div class="product-card" data-category="spices">
+                        <div class="product-image">
+                            <img src="images/products/spice_staranise.png" alt="Star Anise" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-category-tag">Spices</span>
+                            </div>
+                            <h3>Star Anise</h3>
+                            <p class="grade">Grade: Whole Flowers</p>
+                            <p>Exotic spice with a sweet, licorice-like flavor.</p>
+                            <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Star%20Anise" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                        </div>
                     </div>
                 </div>
 
-                <div class="product-card" data-category="spices">
-                    <div class="product-image">
-                        <img src="images/products/turmeric.png" alt="Turmeric">
-                    </div>
-                    <div class="product-info">
-                        <h3>Turmeric</h3>
-                        <p class="grade">Curcumin: 3% - 5%</p>
-                        <p>Vibrant yellow turmeric with high medicinal value.</p>
-                        <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Turmeric" class="btn btn-outline" target="_blank" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 15px;">Enquire Now</a>
-                    </div>
+                <div class="catalog-empty" id="catalogEmpty" role="status">
+                    <h3>No matching products found</h3>
+                    <p>Try clearing your search or selecting a different category.</p>
                 </div>
-
-                <div class="product-card" data-category="spices">
-                    <div class="product-image">
-                        <img src="images/products/clove.png" alt="Cloves">
-                    </div>
-                    <div class="product-info">
-                        <h3>Cloves</h3>
-                        <p class="grade">Grade: Hand-picked</p>
-                        <p>Aromatic flower buds used for culinary and medicinal purposes.</p>
-                        <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Cloves" class="btn btn-outline" target="_blank" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 15px;">Enquire Now</a>
-                    </div>
-                </div>
-
-                <div class="product-card" data-category="spices">
-                    <div class="product-image">
-                        <img src="images/products/cinnamon.png" alt="Cinnamon">
-                    </div>
-                    <div class="product-info">
-                        <h3>Cinnamon</h3>
-                        <p class="grade">Type: Ceylon / Cassia</p>
-                        <p>Sweet and woody flavor, perfect for baking and curries.</p>
-                        <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Cinnamon" class="btn btn-outline" target="_blank" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 15px;">Enquire Now</a>
-                    </div>
-                </div>
-
-                <div class="product-card" data-category="spices">
-                    <div class="product-image">
-                        <img src="images/products/nutmeg.png" alt="Nutmeg">
-                    </div>
-                    <div class="product-info">
-                        <h3>Nutmeg & Mace</h3>
-                        <p class="grade">Grade: ABCD</p>
-                        <p>Subtly sweet spice used in desserts and savory dishes.</p>
-                        <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Nutmeg%20%26%20Mace" class="btn btn-outline" target="_blank" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 15px;">Enquire Now</a>
-                    </div>
-                </div>
-
-                <div class="product-card" data-category="spices">
-                    <div class="product-image">
-                        <img src="images/products/ginger.png" alt="Ginger">
-                    </div>
-                    <div class="product-info">
-                        <h3>Dry Ginger</h3>
-                        <p class="grade">Origin: Cochin</p>
-                        <p>Premium quality dried ginger slices and powder.</p>
-                        <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Dry%20Ginger" class="btn btn-outline" target="_blank" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 15px;">Enquire Now</a>
-                    </div>
-                </div>
-
-                 <div class="product-card" data-category="spices">
-                    <div class="product-image">
-                        <img src="images/products/spice-blends.png" alt="Spice Blends">
-                    </div>
-                    <div class="product-info">
-                        <h3>Custom Spice Blends</h3>
-                        <p class="grade">Customized</p>
-                        <p>Tailor-made spice mixes like Curry Powder, Garam Masala, etc.</p>
-                        <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Custom%20Spice%20Blends" class="btn btn-outline" target="_blank" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 15px;">Enquire Now</a>
-                    </div>
-                </div>
-
-                <!-- Fruits -->
-                <div class="product-card" data-category="fruits">
-                    <div class="product-image">
-                        <img src="images/products/fruit_mango.png" alt="Fresh Mangoes">
-                    </div>
-                    <div class="product-info">
-                        <h3>Fresh Mangoes</h3>
-                        <p class="grade">Variety: Alphonso / Kesar</p>
-                        <p>Sweet, juicy, and premium quality Indian mangoes.</p>
-                        <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Fresh%20Mangoes" class="btn btn-outline" target="_blank" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 15px;">Enquire Now</a>
-                    </div>
-                </div>
-
-                <div class="product-card" data-category="fruits">
-                    <div class="product-image">
-                        <img src="images/products/fruit_banana_new.png" alt="Banana">
-                    </div>
-                    <div class="product-info">
-                        <h3>Nendran Banana</h3>
-                        <p class="grade">Origin: Kerala</p>
-                        <p>Authentic Kerala Nendran bananas, rich in fiber and potassium.</p>
-                        <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Nendran%20Banana" class="btn btn-outline" target="_blank" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 15px;">Enquire Now</a>
-                    </div>
-                </div>
-
-                <div class="product-card" data-category="fruits">
-                    <div class="product-image">
-                        <img src="images/products/fruit_pineapple.png" alt="Pineapple">
-                    </div>
-                    <div class="product-info">
-                        <h3>Pineapple</h3>
-                        <p class="grade">Variety: Vazhakulam</p>
-                        <p>GI-tagged Vazhakulam pineapple, known for sweetness.</p>
-                        <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Pineapple" class="btn btn-outline" target="_blank" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 15px;">Enquire Now</a>
-                    </div>
-                </div>
-
-                <!-- Vegetables -->
-                <div class="product-card" data-category="vegetables">
-                    <div class="product-image">
-                        <img src="images/products/veg_tapioca.png" alt="Tapioca">
-                    </div>
-                    <div class="product-info">
-                        <h3>Tapioca (Cassava)</h3>
-                        <p class="grade">Quality: Export Grade</p>
-                        <p>Fresh, starchy tuber roots sourced directly from farms.</p>
-                        <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Tapioca%20(Cassava)" class="btn btn-outline" target="_blank" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 15px;">Enquire Now</a>
-                    </div>
-                </div>
-
-                <div class="product-card" data-category="vegetables">
-                    <div class="product-image">
-                        <img src="images/products/veg_onion.png" alt="Onion">
-                    </div>
-                    <div class="product-info">
-                        <h3>Onion</h3>
-                        <p class="grade">Quality: Fresh Red</p>
-                        <p>High-quality red onions with strong flavor and aroma.</p>
-                        <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Onion" class="btn btn-outline" target="_blank" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 15px;">Enquire Now</a>
-                    </div>
-                </div>
-
-                <div class="product-card" data-category="vegetables">
-                    <div class="product-image">
-                        <img src="images/products/veg_chilli.png" alt="Green Chilli">
-                    </div>
-                    <div class="product-info">
-                        <h3>Green Chilli</h3>
-                        <p class="grade">Type: Spicy</p>
-                        <p>Fresh green chillies with high heat and pungent aroma.</p>
-                        <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Green%20Chilli" class="btn btn-outline" target="_blank" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 15px;">Enquire Now</a>
-                    </div>
-                </div>
-
-                <!-- Agro Foods -->
-                <div class="product-card" data-category="agro">
-                    <div class="product-image">
-                        <img src="images/products/agro_chips.png" alt="Banana Chips">
-                    </div>
-                    <div class="product-info">
-                        <h3>Banana Chips</h3>
-                        <p class="grade">Type: Fried in Coconut Oil</p>
-                        <p>Crispy, authentic Kerala banana chips.</p>
-                        <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Banana%20Chips" class="btn btn-outline" target="_blank" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 15px;">Enquire Now</a>
-                    </div>
-                </div>
-
-                <div class="product-card" data-category="agro">
-                    <div class="product-image">
-                        <img src="images/products/agro_multigrains.png" alt="Multigrains">
-                    </div>
-                    <div class="product-info">
-                        <h3>Multigrains</h3>
-                        <p class="grade">Source: Rich Source of Fiber</p>
-                        <p>Healthy mix of grains and seeds for a nutritious diet.</p>
-                        <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Multigrains" class="btn btn-outline" target="_blank" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 15px;">Enquire Now</a>
-                    </div>
-                </div>
-
-                <div class="product-card" data-category="agro">
-                    <div class="product-image">
-                        <img src="images/products/agro_raagi.png" alt="Raagi">
-                    </div>
-                    <div class="product-info">
-                        <h3>Raagi</h3>
-                        <p class="grade">Type: Organic Finger Millet</p>
-                        <p>Nutritious finger millet powder, rich in calcium and iron.</p>
-                        <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Raagi" class="btn btn-outline" target="_blank" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 15px;">Enquire Now</a>
-                    </div>
-                </div>
-
-                <!-- More Spices -->
-                <div class="product-card" data-category="spices">
-                    <div class="product-image">
-                        <img src="images/products/spice_staranise.png" alt="Star Anise">
-                    </div>
-                    <div class="product-info">
-                        <h3>Star Anise</h3>
-                        <p class="grade">Grade: Whole Flowers</p>
-                        <p>Exotic spice with a sweet, licorice-like flavor.</p>
-                        <a href="https://wa.me/919876543210?text=I%20am%20interested%20in%20Star%20Anise" class="btn btn-outline" target="_blank" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 15px;">Enquire Now</a>
-                    </div>
-                </div>
-
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer>
@@ -351,12 +426,12 @@
                 <div class="footer-col brand-col">
                     <img src="images/White-logo.png" alt="DB Export" class="footer-logo">
                     <p>Delivering authentic, high-quality spices and agro products from the heart of Kerala to the world.</p>
-                    <p style="margin-top: 10px; color: #bbb;">Sister Company: <a href="https://mhdroshan.github.io/spiceindia/" target="_blank" style="color: #a0522d; font-weight: 600; text-decoration: none;">SPICE BIN</a></p>
+                    <p>Sister Company: <a href="https://mhdroshan.github.io/spiceindia/" target="_blank" rel="noopener noreferrer" class="sister-link">SPICE BIN</a></p>
                     <div class="footer-socials">
-                        <a href="#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
                     </div>
                 </div>
 
@@ -374,9 +449,9 @@
                 <!-- Contact -->
                 <div class="footer-col contact-col">
                     <h4>Contact Us</h4>
-                    <p><i class="fas fa-map-marker-alt"></i> 10/304, KURIKKAL, MANJERI ROAD POOLAKKAL, PUNNAPPALA PUBLIC LIBRARY, THIRUVALI, MALAPPURAM, KERALA, 679328 INDIA</p>
-                    <p><i class="fas fa-phone"></i> +91 96564 12101</p>
-                    <p><i class="fas fa-envelope"></i> dbexportglobal@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> 10/304, KURIKKAL, MANJERI ROAD POOLAKKAL, PUNNAPPALA PUBLIC LIBRARY, THIRUVALI, MALAPPURAM, KERALA, 679328 INDIA</p>
+                    <p><i class="fas fa-phone" aria-hidden="true"></i> +91 96564 12101</p>
+                    <p><i class="fas fa-envelope" aria-hidden="true"></i> dbexportglobal@gmail.com</p>
                 </div>
 
                 <!-- Newsletter -->
@@ -384,8 +459,9 @@
                     <h4>Newsletter</h4>
                     <p>Subscribe for the latest updates and offers.</p>
                     <form class="newsletter-form">
-                        <input type="email" placeholder="Your Email Address" required>
+                        <input type="email" placeholder="Your Email Address" aria-label="Your Email Address" required>
                         <button type="submit" class="btn">Subscribe</button>
+                        <span class="newsletter-feedback" role="status" aria-live="polite"></span>
                     </form>
                 </div>
             </div>
@@ -396,8 +472,8 @@
     </footer>
 
     <!-- WhatsApp Float -->
-    <a href="https://wa.me/919656412101" class="whatsapp-float" target="_blank">
-        <i class="fab fa-whatsapp"></i>
+    <a href="https://wa.me/919656412101" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with DB Export on WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
     </a>
 
     <script src="js/main.js"></script>

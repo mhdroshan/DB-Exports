@@ -43,128 +43,139 @@
       }
     }
     </script>
-    
+
     <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
     <!-- Styles -->
     <link rel="stylesheet" href="css/styles.css">
-    
+
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <!-- Navigation -->
     <header class="header">
         <div class="container">
-            <nav class="navbar">
-                <a href="index.html" class="logo">
+            <nav class="navbar" aria-label="Main navigation">
+                <a href="index.html" class="logo" aria-label="DB Export Home">
                     <img src="images/White-logo.png" alt="DB Export" class="logo-white">
                     <img src="images/logo.png" alt="DB Export" class="logo-colored">
                 </a>
-                <div class="nav-links">
-                    <div class="mobile-close-btn"><i class="fas fa-times"></i></div>
+                <div class="nav-links" id="primary-nav">
+                    <button type="button" class="mobile-close-btn" aria-label="Close navigation menu">
+                        <i class="fas fa-times" aria-hidden="true"></i>
+                    </button>
                     <ul class="nav-menu-items">
                         <li><a href="index.html">Home</a></li>
                         <li><a href="about.html">About Us</a></li>
                         <li><a href="products.html">Products</a></li>
-                        <li><a href="contact.html" class="active">Contact</a></li>
+                        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
                     </ul>
+                    <a href="contact.html" class="nav-cta">Request Quote</a>
                     <div class="mobile-contact-info">
-                        <p><i class="fas fa-envelope"></i> dbexportglobal@gmail.com</p>
-                        <p><i class="fas fa-phone"></i> +91 96564 12101</p>
+                        <p><i class="fas fa-envelope" aria-hidden="true"></i> dbexportglobal@gmail.com</p>
+                        <p><i class="fas fa-phone" aria-hidden="true"></i> +91 96564 12101</p>
                     </div>
                 </div>
-                <div class="hamburger">
+                <button type="button" class="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
                     <span></span>
                     <span></span>
                     <span></span>
-                </div>
+                </button>
             </nav>
         </div>
     </header>
 
-    <!-- Page Header -->
-    <section class="page-header" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/hero-bg.png');">
-        <div class="container">
-            <h1>Get In Touch</h1>
-            <p>We'd love to hear from you. Reach out for export inquiries or collaborations.</p>
-        </div>
-    </section>
+    <main id="main-content">
+        <!-- Page Header -->
+        <section class="page-header" style="background-image: linear-gradient(180deg, rgba(12, 20, 15, 0.7), rgba(12, 20, 15, 0.85)), url('images/hero-bg.png');">
+            <div class="container">
+                <h1>Get In Touch</h1>
+                <p>We'd love to hear from you. Reach out for export inquiries or collaborations.</p>
+            </div>
+        </section>
 
-    <!-- Contact Section -->
-    <section class="contact-section section-padding">
-        <div class="container">
-            <div class="contact-grid">
-                <!-- Contact Info -->
-                <div class="contact-info">
-                    <h2>Contact Information</h2>
-                    <p>Contact us for quotes, samples, or any other information.</p>
-                    <hr style="margin: 20px 0; border: 0; border-top: 1px solid #ddd;">
-                    
-                    <div class="info-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <h4>Address</h4>
-                            <p>DB Export, 10/304, KURIKKAL, MANJERI ROAD POOLAKKAL,<br>PUNNAPPALA PUBLIC LIBRARY, THIRUVALI,<br>MALAPPURAM, KERALA, 679328 INDIA</p>
-                        </div>
-                    </div>
-                    
-                    <div class="info-item">
-                        <i class="fas fa-phone"></i>
-                        <div>
-                            <h4>Phone</h4>
-                            <p>+91 96564 12101</p>
-                        </div>
-                    </div>
-                    
-                    <div class="info-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h4>Email</h4>
-                            <p>dbexportglobal@gmail.com</p>
-                        </div>
-                    </div>
-                    
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
+        <!-- Contact Section -->
+        <section class="contact-section section-padding">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Info -->
+                    <div class="contact-info">
+                        <h2>Contact Information</h2>
+                        <p>Contact us for quotes, samples, or any other information.</p>
+                        <hr class="contact-divider">
 
-                <!-- Contact Form -->
-                <div class="contact-form-wrapper">
-                    <form id="contactForm" class="contact-form">
-                        <div class="form-group">
-                            <label for="name">Full Name</label>
-                            <input type="text" id="name" name="name" required>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>DB Export, 10/304, KURIKKAL, MANJERI ROAD POOLAKKAL,<br>PUNNAPPALA PUBLIC LIBRARY, THIRUVALI,<br>MALAPPURAM, KERALA, 679328 INDIA</p>
+                            </div>
                         </div>
-                        <div class="form-group">
-                            <label for="email">Email Address</label>
-                            <input type="email" id="email" name="email" required>
+
+                        <div class="info-item">
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p><a href="tel:+919656412101">+91 96564 12101</a></p>
+                            </div>
                         </div>
-                        <div class="form-group">
-                            <label for="subject">Subject</label>
-                            <input type="text" id="subject" name="subject" required>
+
+                        <div class="info-item">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:dbexportglobal@gmail.com">dbexportglobal@gmail.com</a></p>
+                            </div>
                         </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="5" required></textarea>
+
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
                         </div>
-                        <button type="submit" class="btn">Send Message</button>
-                    </form>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Full Name</label>
+                                    <input type="text" id="name" name="name" autocomplete="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" name="email" autocomplete="email" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn">Send Message</button>
+                            <div class="form-feedback" id="contactFeedback" role="status" aria-live="polite"></div>
+                        </form>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Map (Placeholder) -->
-    <section class="map-section">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15655.05107448607!2d76.17197114951587!3d11.205180223531814!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba63a0013e5cf2f%3A0xe65fc20ca67f5a15!2sThiruvaly%2C%20Kerala%20676123!5e0!3m2!1sen!2sin!4v1770974650748!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-    </section>
+        <!-- Map -->
+        <section class="map-section" aria-label="Location map">
+            <iframe title="DB Export Location Map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15655.05107448607!2d76.17197114951587!3d11.205180223531814!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba63a0013e5cf2f%3A0xe65fc20ca67f5a15!2sThiruvaly%2C%20Kerala%20676123!5e0!3m2!1sen!2sin!4v1770974650748!5m2!1sen!2sin" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer>
@@ -174,12 +185,12 @@
                 <div class="footer-col brand-col">
                     <img src="images/White-logo.png" alt="DB Export" class="footer-logo">
                     <p>Delivering authentic, high-quality spices and agro products from the heart of Kerala to the world.</p>
-                    <p style="margin-top: 10px; color: #bbb;">Sister Company: <a href="https://mhdroshan.github.io/spiceindia/" target="_blank" style="color: #a0522d; font-weight: 600; text-decoration: none;">SPICE BIN</a></p>
+                    <p>Sister Company: <a href="https://mhdroshan.github.io/spiceindia/" target="_blank" rel="noopener noreferrer" class="sister-link">SPICE BIN</a></p>
                     <div class="footer-socials">
-                        <a href="#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
                     </div>
                 </div>
 
@@ -197,9 +208,9 @@
                 <!-- Contact -->
                 <div class="footer-col contact-col">
                     <h4>Contact Us</h4>
-                    <p><i class="fas fa-map-marker-alt"></i> 10/304, KURIKKAL, MANJERI ROAD POOLAKKAL, PUNNAPPALA PUBLIC LIBRARY, THIRUVALI, MALAPPURAM, KERALA, 679328 INDIA</p>
-                    <p><i class="fas fa-phone"></i> +91 96564 12101</p>
-                    <p><i class="fas fa-envelope"></i> dbexportglobal@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> 10/304, KURIKKAL, MANJERI ROAD POOLAKKAL, PUNNAPPALA PUBLIC LIBRARY, THIRUVALI, MALAPPURAM, KERALA, 679328 INDIA</p>
+                    <p><i class="fas fa-phone" aria-hidden="true"></i> +91 96564 12101</p>
+                    <p><i class="fas fa-envelope" aria-hidden="true"></i> dbexportglobal@gmail.com</p>
                 </div>
 
                 <!-- Newsletter -->
@@ -207,8 +218,9 @@
                     <h4>Newsletter</h4>
                     <p>Subscribe for the latest updates and offers.</p>
                     <form class="newsletter-form">
-                        <input type="email" placeholder="Your Email Address" required>
+                        <input type="email" placeholder="Your Email Address" aria-label="Your Email Address" required>
                         <button type="submit" class="btn">Subscribe</button>
+                        <span class="newsletter-feedback" role="status" aria-live="polite"></span>
                     </form>
                 </div>
             </div>
@@ -219,8 +231,8 @@
     </footer>
 
     <!-- WhatsApp Float -->
-    <a href="https://wa.me/919656412101" class="whatsapp-float" target="_blank">
-        <i class="fab fa-whatsapp"></i>
+    <a href="https://wa.me/919656412101" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with DB Export on WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
     </a>
 
     <script src="js/main.js"></script>
